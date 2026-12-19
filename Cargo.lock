@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "rusty-vault"
+name = "day-01-setup"
 version = "0.1.0"
