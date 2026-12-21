@@ -20,7 +20,7 @@ Instead of just watching tutorials, I want to learn by writing code, solving pro
 | Day | Topic | Status |
 |---|---|---|
 | 01 | Setup, Cargo, First Commit | ✅ Done |
-| 02 | Ownership and Borrowing | ⏳ Planned |
+| 02 | Ownership and Borrowing | ✅ Done |
 | 03 | Structs and Methods | ⏳ Planned |
 | 04 | Enums, Option and Result | ⏳ Planned |
 | 05 | Error Handling | ⏳ Planned |
