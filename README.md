@@ -22,11 +22,7 @@ Instead of just watching tutorials, I want to learn by writing code, solving pro
 | 01 | Setup, Cargo, First Commit | ✅ Done |
 | 02 | Ownership and Borrowing | ✅ Done |
 | 03 | Structs and Methods | ✅ Done |
-<<<<<<< HEAD
-| 04 | Enums, Option and Result | ✅ Done|
-=======
 | 04 | Enums, Option and Result | ✅ Done |
->>>>>>> 2ad50485acb311c9bb2ce24ee4de3abca453ebdf
 | 05 | Error Handling | ⏳ Planned |
 | 06 | Modules and Crates | ⏳ Planned |
 | 07 | Traits and Generics | ⏳ Planned |
