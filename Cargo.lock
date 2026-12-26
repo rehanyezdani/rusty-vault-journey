@@ -33,6 +33,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "day-06-modules"
+version = "0.1.0"
+
+[[package]]
 name = "proc-macro2"
 version = "1.0.109"
 source = "registry+https://github.com/rust-lang/crates.io-index"
