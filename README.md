@@ -23,7 +23,7 @@ Instead of just watching tutorials, I want to learn by writing code, solving pro
 | 02 | Ownership and Borrowing | ✅ Done |
 | 03 | Structs and Methods | ✅ Done |
 | 04 | Enums, Option and Result | ✅ Done |
-| 05 | Error Handling | ⏳ Planned |
+| 05 | Error Handling | ✅ Done |
 | 06 | Modules and Crates | ⏳ Planned |
 | 07 | Traits and Generics | ⏳ Planned |
 | 08 | Iterators and Closures | ⏳ Planned |
