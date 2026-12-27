@@ -25,7 +25,7 @@ Instead of just watching tutorials, I want to learn by writing code, solving pro
 | 04 | Enums, Option and Result | ✅ Done |
 | 05 | Error Handling | ✅ Done |
 | 06 | Modules and Crates | ✅ Done |
-| 07 | Traits and Generics | ⏳ Planned |
+| 07 | Traits and Generics | ✅ Done |
 | 08 | Iterators and Closures | ⏳ Planned |
 | 09 | File I/O | ⏳ Planned |
 | 10 | Testing | ⏳ Planned |
