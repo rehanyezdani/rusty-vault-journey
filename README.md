@@ -26,7 +26,7 @@ Instead of just watching tutorials, I want to learn by writing code, solving pro
 | 05 | Error Handling | ✅ Done |
 | 06 | Modules and Crates | ✅ Done |
 | 07 | Traits and Generics | ✅ Done |
-| 08 | Iterators and Closures | ⏳ Planned |
+| 08 | Iterators and Closures | ✅ Done |
 | 09 | File I/O | ⏳ Planned |
 | 10 | Testing | ⏳ Planned |
 | 11 | Threads and Concurrency | ⏳ Planned |
